@@ -2,11 +2,25 @@
 
 > Junior Cloud / Systems Engineer | AWS | Linux | Tanger, Maroc
 
-Site en ligne : http://15.236.40.11
+**Statut : projet arrêté.** L'instance EC2 a été coupée à la fin de l'offre gratuite AWS, pour éviter des frais. Le site n'est donc plus en ligne ; la configuration et la démarche sont documentées ci-dessous.
 
 ---
 
 ## Architecture du projet
+
+```
+Navigateur
+   │  HTTP (port 80)
+   ▼
+EC2 Amazon Linux 2023 + Apache ──► page HTML / CSS / JavaScript
+   │
+   │  fetch() en HTTPS
+   ▼
+Lambda Function URL (Python 3.12) ──► DynamoDB (table portfolio-visits)
+```
+
+Le visiteur charge la page servie par Apache sur EC2 ; le JavaScript appelle la fonction Lambda, qui incrémente le compteur de visites stocké dans DynamoDB et renvoie la nouvelle valeur.
+
 ---
 
 ## Services AWS utilisés
