@@ -4,10 +4,6 @@
 
 **Statut : projet arrêté.** L'instance EC2 a été coupée à la fin de l'offre gratuite AWS, pour éviter des frais. Le site n'est donc plus en ligne ; la configuration et la démarche sont documentées ci-dessous.
 
-![Le site quand il était en ligne](images/site-en-ligne.jpg)
-
-*Capture du site quand il était en ligne (février 2026), avec le compteur de visites alimenté par Lambda et DynamoDB.*
-
 ---
 
 ## Architecture du projet
